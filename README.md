@@ -122,7 +122,7 @@ npm run preview
 
 ## Tech Stack
 
-- **React 18** + **TypeScript** + **Vite**
+- **React 19** + **TypeScript** + **Vite**
 - **Tailwind CSS**
 - **Web Audio API** (real-time DSP & analysis)
 - **Lucide React** (icons)
