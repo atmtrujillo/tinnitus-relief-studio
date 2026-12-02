@@ -1,6 +1,11 @@
 # Tinnitus Relief Studio
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/atmtrujillo/tinnitus-relief-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/atmtrujillo/tinnitus-relief-studio/actions/workflows/ci.yml)
+[![Deploy to GitHub Pages](https://github.com/atmtrujillo/tinnitus-relief-studio/actions/workflows/deploy.yml/badge.svg)](https://github.com/atmtrujillo/tinnitus-relief-studio/actions/workflows/deploy.yml)
+[![Live App](https://img.shields.io/badge/Live%20App-GitHub%20Pages-2ea44f.svg)](https://atmtrujillo.github.io/tinnitus-relief-studio/)
+
+**Try it live:** [atmtrujillo.github.io/tinnitus-relief-studio](https://atmtrujillo.github.io/tinnitus-relief-studio/)
 
 A browser-based, real-time audio engineering and experimentation studio designed to help people identify the perceived pitch of their tinnitus, explore experimental acoustic techniques (including phase inversion), build personalised masking/sound-therapy mixes, and track subjective relief over time.
 
@@ -63,7 +68,7 @@ src/
 │   ├── noise.ts            # Seamless stereo white, pink & brown noise buffer synthesis
 │   └── nodes.ts            # Smooth AudioParam ramps, Butterworth filters, panner & LFO helpers
 ├── components/
-│   ├── common/             # SafetyBanner, EmergencyStop, ReliefSessionModal
+│   ├── common/             # SafetyBanner, ReliefSessionModal
 │   ├── controls/           # FrequencyControl, VolumeSlider
 │   ├── layout/             # Sidebar, MobileNav, TransportBar
 │   └── visualizer/         # WaveformDisplay (oscilloscope), SpectrumDisplay (log FFT)
@@ -105,9 +110,10 @@ npm run dev
 
 Open the local URL printed by Vite (by default `http://localhost:5173`).
 
-### Production Build
+### Tests & Production Build
 
 ```bash
+npm test
 npm run build
 npm run preview
 ```
