@@ -99,7 +99,7 @@ All audio runs 100% client-side in the browser using the **Web Audio API** — n
 
 ### Prerequisites
 
-- **Node.js** 18+ and **npm**
+- **Node.js** 20+ and **npm**
 
 ### Install & Run
 

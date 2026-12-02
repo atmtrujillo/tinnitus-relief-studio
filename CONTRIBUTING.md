@@ -9,7 +9,7 @@ Thank you for your interest in contributing to **Tinnitus Relief Studio**! Contr
    git clone https://github.com/<your-username>/tinnitus-relief-studio.git
    cd tinnitus-relief-studio
    ```
-2. Install dependencies (Node.js 18+):
+2. Install dependencies (Node.js 20+):
    ```bash
    npm install
    ```
