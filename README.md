@@ -1,6 +1,8 @@
 # Tinnitus Relief Studio
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/atmtrujillo/tinnitus-relief-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/atmtrujillo/tinnitus-relief-studio/actions/workflows/ci.yml)
+[![Deploy to GitHub Pages](https://github.com/atmtrujillo/tinnitus-relief-studio/actions/workflows/deploy.yml/badge.svg)](https://github.com/atmtrujillo/tinnitus-relief-studio/actions/workflows/deploy.yml)
 [![Live App](https://img.shields.io/badge/Live%20App-GitHub%20Pages-2ea44f.svg)](https://atmtrujillo.github.io/tinnitus-relief-studio/)
 
 **Try it live:** [atmtrujillo.github.io/tinnitus-relief-studio](https://atmtrujillo.github.io/tinnitus-relief-studio/)
