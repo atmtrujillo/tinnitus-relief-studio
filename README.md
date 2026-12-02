@@ -1,6 +1,9 @@
 # Tinnitus Relief Studio
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live App](https://img.shields.io/badge/Live%20App-GitHub%20Pages-2ea44f.svg)](https://atmtrujillo.github.io/tinnitus-relief-studio/)
+
+**Try it live:** [atmtrujillo.github.io/tinnitus-relief-studio](https://atmtrujillo.github.io/tinnitus-relief-studio/)
 
 A browser-based, real-time audio engineering and experimentation studio designed to help people identify the perceived pitch of their tinnitus, explore experimental acoustic techniques (including phase inversion), build personalised masking/sound-therapy mixes, and track subjective relief over time.
 
